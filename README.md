@@ -1,3 +1,15 @@
-# RustDocumentationDocumentLand
+# Document - Rust documentation
 
-Rust documentation for the Document element.
+The generated `rustdoc` tree for the `Document` Element of
+[Land](https://github.com/CodeEditorLand/Land), published as its API reference.
+
+`doc/` is generated output: do not edit it by hand. Regenerate it from the Land
+tree, where the crate lives:
+
+```bash
+Maintain Documentation Render --Only Document
+```
+
+`doc/_headers` is the Cloudflare Pages policy that lets `editor.land` embed this
+tree. It is written from `Element/Maintain/Source/Documentation/_headers`, which
+is the file to edit.
